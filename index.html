@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <link rel="stylesheet" type="text/css" href="style.css" media="screen">
+    
+        <link rel="icon" type="image/png" href="img/arquivoconfidencal.png"/>   
+
+        <!-- linkar banco de dados-->
+    <title>OnlyMine</title>
+    <meta name="author" content="Caio Vinicius Santos de Souza">
+    <meta name="description" content="Página de Login OnlyMine">
+</head>
+
+<header class="Bemvindo"> Bem-vindo ao nosso...<br>
+<p class="icone">
+    <!-- linkar audio do arquivo confidencial-->
+         <img class="icone" src="img/arquivoconfidencal.png"  width="480"></p>    
+</header>
+
+<body>
+  
+   <div class="bloco"> 
+   <h1 class="titulo"> Acesso </h1>
+   <p class="Sub">Faça Login para continuar</p>
+
+<fieldset class="Login">
+ <div class="usuario">
+  <label for="usuario">usuario</label>
+  <input type="text" id="InputUsuario" name="usuario" placeholder="Digite seu usuário" required>
+</div>
+
+
+<div class="senha">
+  <label for="senha">Senha:</label>
+  <input type="password" id="InputSenha" name="senha" placeholder="Digite sua senha" required>
+</div>
+
+<button class="botão" onclick="validarLogin()">Entrar</button>
+
+</div>
+</fieldset>
+
+<p id="resultado"></p>
+</body>
+<!-- 
+para linkar outras paginas 
+<a href= "link" target="_blank"> texto</a> 
+-->
+<footer class="rodapé">
+    <p class="direitos">© 2026 Caio Vinicius Santos de Souza. Todos os direitos reservados.</p>
+</footer>
+    <script src="script.js"></script>
+</html>
